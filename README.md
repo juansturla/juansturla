@@ -26,4 +26,6 @@ Samples for the [.NET MAUI Community Toolkit](https://github.com/CommunityToolki
 - `ItemTappedEventArgs` converter sample
 - `ListIsNullOrEmpty`, `StringToList` and `ListToString` converter samples
 
-I also gave a talk at MonkeyConf 2021 on writing platform-specific code in .NET MAUI ([code](https://github.com/juansturla/MonkeyConf_CodeSpecifics)).
+I also made [Christmas Talk](https://github.com/juansturla/christmas-talk), a Claude plugin for festive replies in any language, published in the [Claude plugin directory](https://claude.ai/customize/plugins/id/c97f36dd-07cb-467a-a993-197bea016c11%40anthropic-plugin-directory?via=directory).
+
+I gave a talk at MonkeyConf 2021 on writing platform-specific code in .NET MAUI ([code](https://github.com/juansturla/MonkeyConf_CodeSpecifics)).
